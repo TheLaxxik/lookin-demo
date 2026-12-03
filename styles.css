@@ -101,7 +101,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .link:hover { text-decoration-thickness: 2px; }
 
 /* Hlavička */
-.top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+.top { position: relative; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+
+/* Povinný obdĺžnik: ilustračné demo */
+.demo-note {
+  width: calc(100% - 2 * var(--gutter)); max-width: calc(var(--wrap) - 2 * var(--gutter));
+  margin: 12px auto 0; padding: 10px 14px;
+  background: var(--blush); border: 1px solid var(--ink); border-left-width: 4px;
+  color: var(--ink); font-size: .875rem; line-height: 1.45;
+}
+.demo-note strong { display: block; font-weight: 600; }
 .top__in { display: flex; align-items: center; gap: var(--s3); min-height: 64px; }
 .mark { display: inline-flex; flex-direction: column; text-decoration: none; line-height: 1; margin-right: auto; padding: 6px 0; }
 .mark__big { font-size: 1.25rem; font-weight: 500; letter-spacing: .32em; }
@@ -209,6 +218,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .foot__in { display: grid; gap: 4px; }
 .foot__name { font-weight: 500; }
 .foot__small { font-size: .8125rem; color: var(--muted); }
+.foot__license { margin-top: var(--s2); padding-top: var(--s2); border-top: 1px solid var(--line); max-width: 80ch; font-size: .75rem; line-height: 1.5; }
 
 /* Spodná lišta na mobile */
 .dock {
@@ -218,7 +228,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: var(--paper); border-top: 1px solid var(--line);
 }
 .dock .btn { min-height: 52px; }
-.dock .btn--line { background: var(--paper); }
 
 /* Tablet */
 @media (min-width: 640px) {
